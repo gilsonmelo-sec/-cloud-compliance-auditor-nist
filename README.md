@@ -141,7 +141,7 @@ python main.py --profile audit-readonly --region us-east-1 --output report_nist_
 **Gilson Freitas de Souza Melo**
 *Network & Cloud Security Architect | MBA Candidate in Computer Network Engineering, Cloud & AI | LL.B.*
 * 20+ years of experience in enterprise network infrastructure, server administration, and technology-assisted security investigations.
-* Connect on [LinkedIn](https://linkedin.com)
+** Connect on [LinkedIn](https://www.linkedin.com/in/gilson-freitas-de-souza-melo-53528a399/)
 
 ---
 
