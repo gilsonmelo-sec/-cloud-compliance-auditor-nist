@@ -1,0 +1,48 @@
+gitignore
+# ==========================================
+# Security, Secrets & Cloud Credentials
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+credentials.json
+aws_credentials*
+.aws/
+
+# ==========================================
+# Generated Audit Reports & Evidence Outputs
+# ==========================================
+*report*.json
+*report*.csv
+*report*.html
+*.log
+
+# ==========================================
+# Python Bytecode, Cache & Virtual Envs
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+
+# ==========================================
+# Testing, Linting & IDE Configuration
+# ==========================================
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
