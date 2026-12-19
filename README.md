@@ -130,7 +130,7 @@ python main.py --profile audit-readonly --region us-east-1 --output report_nist_
 
 * [x] Core AWS IAM, VPC Security Group, and S3 compliance checks
 * [x] NIST CSF 2.0 & SOC 2 control mapping engine
-* [ ] Multi-cloud expansion: Google Cloud Platform (GCP) IAM & Firewall rules
+* [x] Multi-cloud expansion: Google Cloud Platform (GCP) IAM & Firewall rules
 * [ ] Automated remediation playbooks (opt-in dry-run mode)
 * [ ] CI/CD integration via GitHub Actions
 
